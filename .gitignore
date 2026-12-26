@@ -3,3 +3,4 @@ config.py
 __pycache__/
 PyWhatKit_DB.txt
 test_gemini.py
+tempCodeRunnerFile.py
